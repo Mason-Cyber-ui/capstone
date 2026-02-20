@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Festival Finder</title>
+    
+    <!-- Links to your design file -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Links to your logic file. type="module" allows imports. -->
+    <script src="script.js" type="module"></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Free Festival Finder</h1>
+
+        <!-- 1. The Art Gallery (Top) -->
+        <h3>Select Art from Gallery</h3>
+        <div id="art-gallery-container" class="art-gallery">
+            <!-- Images appear here automatically -->
+        </div>
+
+        <!-- 2. The Drop Zones (Middle) -->
+        <h3>... or Upload Your Own</h3>
+        <div class="upload-section">
+            
+            <!-- Box 1 -->
+            <div class="drop-zone" id="dropZone1">
+                <div class="zone-content">
+                    <p><strong>Box 1</strong><br>Drag Art Here<br>or Click to Upload</p>
+                </div>
+                <!-- This is the hidden file selector -->
+                <input type="file" accept="image/*" hidden>
+            </div>
+
+            <!-- Box 2 -->
+            <div class="drop-zone" id="dropZone2">
+                <div class="zone-content">
+                    <p><strong>Box 2</strong><br>Drag Art Here<br>or Click to Upload</p>
+                </div>
+                <input type="file" accept="image/*" hidden>
+            </div>
+
+            <!-- Box 3 -->
+            <div class="drop-zone" id="dropZone3">
+                <div class="zone-content">
+                    <p><strong>Box 3</strong><br>Drag Art Here<br>or Click to Upload</p>
+                </div>
+                <input type="file" accept="image/*" hidden>
+            </div>
+
+        </div>
+
+        <!-- 3. The Search Buttons -->
+        <div class="search-box">
+            <button id="clickMe">Find Matching Festivals!</button>
+            <button id="clearAll">Clear All</button>
+            <button id="randomFestival">Random Festival</button>
+        </div>
+
+        <!-- 4. The Results Area -->
+        <div id="preview-container">
+            <p><em>Results will appear here...</em></p>
+        </div>
+    </div>
+</body>
+</html>

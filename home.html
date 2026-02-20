@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Festival Finder - Home</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Links to your logic file -->
+    <script src="app.js" type="module"></script>
+</head>
+
+<body class="bg-gray-900 text-white min-h-screen">
+    <!-- Navigation -->
+    <nav class="bg-gray-800 border-b border-gray-700">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-8">
+                    <h1 class="text-2xl font-bold text-green-400">🎨 Free Festival Finder</h1>
+                    <div class="hidden md:flex space-x-6">
+                        <a href="home.html" class="text-white hover:text-green-400 transition-colors">Home</a>
+                        <a href="gallery.html" class="text-white hover:text-green-400 transition-colors">Gallery</a>
+                        <a href="upload.html" class="text-white hover:text-green-400 transition-colors">Upload</a>
+                        <a href="results.html" class="text-white hover:text-green-400 transition-colors">Results</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="max-w-6xl mx-auto px-4 py-12">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-bold mb-4 text-green-400">Welcome to Free Festival Finder</h2>
+            <p class="text-xl text-gray-300 mb-8">Find the perfect festivals for your artwork automatically</p>
+        </div>
+
+        <!-- Feature Cards -->
+        <div class="grid md:grid-cols-3 gap-8 mb-12">
+            <div class="bg-gray-800 rounded-lg p-6 border border-gray-700 hover:border-green-400 transition-colors">
+                <div class="text-3xl mb-4">🖼️</div>
+                <h3 class="text-xl font-semibold mb-2 text-green-400">Browse Gallery</h3>
+                <p class="text-gray-300">Select from our curated collection of art styles</p>
+                <a href="gallery.html" class="inline-block mt-4 text-green-400 hover:text-green-300">View Gallery →</a>
+            </div>
+
+            <div class="bg-gray-800 rounded-lg p-6 border border-gray-700 hover:border-green-400 transition-colors">
+                <div class="text-3xl mb-4">📤</div>
+                <h3 class="text-xl font-semibold mb-2 text-green-400">Upload Your Art</h3>
+                <p class="text-gray-300">Upload your own artwork for festival matching</p>
+                <a href="upload.html" class="inline-block mt-4 text-green-400 hover:text-green-300">Upload Art →</a>
+            </div>
+
+            <div class="bg-gray-800 rounded-lg p-6 border border-gray-700 hover:border-green-400 transition-colors">
+                <div class="text-3xl mb-4">🎯</div>
+                <h3 class="text-xl font-semibold mb-2 text-green-400">Smart Matching</h3>
+                <p class="text-gray-300">AI-powered festival matching based on your art style</p>
+                <a href="results.html" class="inline-block mt-4 text-green-400 hover:text-green-300">View Results →</a>
+            </div>
+        </div>
+
+        <!-- Quick Start Section -->
+        <div class="bg-gray-800 rounded-lg p-8 border border-gray-700">
+            <h3 class="text-2xl font-semibold mb-4 text-green-400">Quick Start Guide</h3>
+            <div class="grid md:grid-cols-4 gap-4 text-center">
+                <div class="bg-gray-700 rounded p-4">
+                    <div class="text-2xl mb-2">1️⃣</div>
+                    <p class="text-sm">Browse gallery or upload art</p>
+                </div>
+                <div class="bg-gray-700 rounded p-4">
+                    <div class="text-2xl mb-2">2️⃣</div>
+                    <p class="text-sm">Select up to 3 artworks</p>
+                </div>
+                <div class="bg-gray-700 rounded p-4">
+                    <div class="text-2xl mb-2">3️⃣</div>
+                    <p class="text-sm">Click "Find Matching Festivals"</p>
+                </div>
+                <div class="bg-gray-700 rounded p-4">
+                    <div class="text-2xl mb-2">4️⃣</div>
+                    <p class="text-sm">Get matched festival results</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stats Section -->
+        <div class="mt-12 text-center">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="text-3xl font-bold text-green-400">10+</div>
+                    <p class="text-gray-300">Art Styles Supported</p>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-green-400">50+</div>
+                    <p class="text-gray-300">Festivals in Database</p>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-green-400">95%</div>
+                    <p class="text-gray-300">Match Accuracy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
